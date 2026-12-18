@@ -1,0 +1,4 @@
+interface:
+  display_name: "绘本动画制作"
+  short_description: "从连续原画或多格图制作低成本绘本动画，控制淡化节奏并校验成片"
+  default_prompt: "用 $storybook-animation 将这组原画制作成绘本动画，先验证代表镜头，再导出 GIF 和 MP4。"

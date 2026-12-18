@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/README.md
+!/SECURITY.md
+!/skills/
+!/skills/storybook-animation/
+!/skills/storybook-animation/SKILL.md
+!/skills/storybook-animation/agents/
+!/skills/storybook-animation/agents/openai.yaml
+!/skills/storybook-animation/references/
+!/skills/storybook-animation/references/*.md
+!/skills/storybook-animation/scripts/
+!/skills/storybook-animation/scripts/render.py
+!/tests/
+!/tests/test_render.py
